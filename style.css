@@ -1,0 +1,114 @@
+/* Configurações Globais */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+.header-banner {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border-left: 5px solid #3b82f6;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.header-banner h1 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.header-banner p {
+    color: #94a3b8;
+    font-size: 1rem;
+}
+
+/* Texto Introdutório */
+.intro-text {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #475569;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+/* Lista de Conceitos */
+.concepts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.concept-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.concept-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    background-color: #f8fafc;
+}
+
+/* Estado de ativo/selecionado pelo JS */
+.concept-card.active {
+    border-color: #3b82f6;
+    background-color: #eff6ff;
+}
+
+/* Badges de Categorias */
+.badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-css { background-color: #dbeafe; color: #1e40af; }
+.badge-html { background-color: #ffedd5; color: #9a3412; }
+.badge-js { background-color: #fef9c3; color: #854d0e; }
+.badge-video { background-color: #f3e8ff; color: #6b21a8; }
+
+.code-inline {
+    font-family: Consolas, Monaco, monospace;
+    background-color: #f1f5f9;
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #0f172a;
+    font-size: 0.95rem;
+}
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #94a3b8;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+}
